@@ -1,0 +1,1115 @@
+<!DOCTYPE html>
+<html lang="en" class="lenis">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cycles — James J. Nowdomski III</title>
+  <meta name="description" content="A journey through faith, love, and the human spirit. Poetry, reflections, and meditations by James J. Nowdomski III." />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400;1,700&family=Dancing+Script:wght@400;700&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400;1,600&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <!-- External CSS -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  <link rel="stylesheet" href="css/custom.min.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+  <link rel="stylesheet" href="https://unpkg.com/lenis@1.3.25/dist/lenis.css" />
+</head>
+<body>
+
+  <!-- Custom Cursor -->
+  <div class="cursor"></div>
+  <div class="cursor-follower"></div>
+
+  <!-- Preloader -->
+  <div id="preloader">
+    <div class="preloader-title">Cycles</div>
+    <div class="preloader-bar-wrap">
+      <div class="preloader-bar"></div>
+    </div>
+    <div class="preloader-count">0%</div>
+  </div>
+
+  <!-- Page Transition -->
+  <div class="page-transition"></div>
+
+  <!-- ===== NAVIGATION ===== -->
+  <nav class="site-nav">
+    <div class="nav-inner">
+      <a href="#" class="nav-logo" data-nav="home">
+        Cycles
+        <span>by James J. Nowdomski III</span>
+      </a>
+
+      <ul class="nav-menu">
+        <li><a href="#" class="nav-link active" data-page="home">Home</a></li>
+        <li><a href="#" class="nav-link" data-page="about">About</a></li>
+        <li><a href="#" class="nav-link" data-page="inside">Inside the Book</a></li>
+        <li><a href="#" class="nav-link" data-page="blog">Blog</a></li>
+        <li><a href="#" class="nav-link" data-page="articles">Articles</a></li>
+        <li><a href="#" class="nav-link" data-page="reviews">Reviews</a></li>
+        <li><a href="#" class="nav-link" data-page="contact">Contact</a></li>
+        <li><a href="#" class="nav-cta" data-nav="buy">Buy the Book</a></li>
+      </ul>
+
+      <button class="nav-burger" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile Drawer -->
+  <div class="drawer-overlay"></div>
+  <div class="nav-drawer">
+    <div class="drawer-links">
+      <a href="#" class="drawer-link" data-page="home">Home</a>
+      <a href="#" class="drawer-link" data-page="about">About the Book</a>
+      <a href="#" class="drawer-link" data-page="inside">Inside the Book</a>
+      <a href="#" class="drawer-link" data-page="blog">Blog</a>
+      <a href="#" class="drawer-link" data-page="articles">Articles</a>
+      <a href="#" class="drawer-link" data-page="reviews">Reviews</a>
+      <a href="#" class="drawer-link" data-page="buy">Buy the Book</a>
+      <a href="#" class="drawer-link" data-page="contact">Contact</a>
+    </div>
+  </div>
+
+  <!-- ===================================================
+       PAGE: HOME
+       =================================================== -->
+  <div id="page-home" class="page active">
+
+    <!-- Hero -->
+    <section id="hero">
+      <div class="hero-bg-texture"></div>
+      <div class="hero-noise"></div>
+      <div class="hero-inner">
+        <div class="hero-text-col">
+          <p class="t-eyebrow hero-eyebrow">A New Poetry Collection</p>
+          <h1 class="hero-title">
+            <em>Cycles</em>
+            A Journey Through<br>Faith, Love &amp; Life
+          </h1>
+          <p class="hero-subtitle">Life moves in rhythms. Every sunrise follows a sunset. Every ending carries the promise of a new beginning.</p>
+          <div class="hero-btns">
+            <a href="#" class="btn-gold" data-nav="buy">
+              <span>Buy the Book</span>
+              <i class="fa-solid fa-arrow-right"></i>
+            </a>
+            <a href="#" class="btn-outline" style="color:var(--c-gold);border-color:var(--c-gold);" data-nav="inside">
+              <span>Explore Inside</span>
+            </a>
+          </div>
+        </div>
+        <div class="hero-book-col">
+          <div class="hero-book-wrap">
+            <div class="hero-book-glow"></div>
+            <img src="images/front-cover.jpeg" alt="Cycles by James J. Nowdomski III" class="hero-book-img" />
+          </div>
+        </div>
+      </div>
+      <div class="hero-scroll-hint">
+        <div class="scroll-mouse"><div class="scroll-wheel"></div></div>
+        <span class="scroll-label">Scroll</span>
+      </div>
+    </section>
+
+    <!-- Quote Marquee -->
+    <div class="quote-strip">
+      <div class="quote-marquee">
+        <div class="quote-marquee-track">
+          <span class="quote-item">Faith in God</span>
+          <span class="quote-item">The Power of Love</span>
+          <span class="quote-item">Life's Wisdom</span>
+          <span class="quote-item">There are no answers — only reasons</span>
+          <span class="quote-item">Poetry &amp; Reflection</span>
+          <span class="quote-item">Cycles of Life</span>
+          <span class="quote-item">Faith in God</span>
+          <span class="quote-item">The Power of Love</span>
+          <span class="quote-item">Life's Wisdom</span>
+          <span class="quote-item">There are no answers — only reasons</span>
+          <span class="quote-item">Poetry &amp; Reflection</span>
+          <span class="quote-item">Cycles of Life</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- About Teaser -->
+    <section class="section">
+      <div class="container">
+        <div class="about-teaser-grid">
+          <div class="about-teaser-img-wrap reveal-left">
+            <img src="images/about-the-author.jpeg" alt="James J. Nowdomski III" class="about-teaser-img" />
+          </div>
+          <div class="about-teaser-text">
+            <p class="t-eyebrow reveal" data-delay="1">About the Author</p>
+            <h2 class="t-display reveal" data-delay="2">James J.<br>Nowdomski III</h2>
+            <div class="gold-divider reveal" data-delay="2"><span class="gold-divider-icon">✦</span></div>
+            <blockquote class="about-teaser-quote reveal" data-delay="3">
+              "An ordinary man, with an ordinary life, with emotional insight, and an extraordinary soul."
+            </blockquote>
+            <p class="t-body reveal" data-delay="4">
+              Rather than telling one continuous story, <em>Cycles</em> offers a collection of original poems, reflections, and meditations that explore three of humanity's greatest forces — faith, love, and the wisdom found through life's experiences.
+            </p>
+            <div class="reveal" data-delay="5">
+              <a href="#" class="btn-primary" data-nav="about">
+                <span>Read More</span>
+                <i class="fa-solid fa-arrow-right"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Three Pillars -->
+    <section class="section pillars-section">
+      <div class="container">
+        <div class="text-center reveal">
+          <p class="t-eyebrow">What You'll Discover</p>
+          <h2 class="t-display mt-2">Three Paths,<br>One Journey</h2>
+          <div class="gold-divider mt-3"><span class="gold-divider-icon">✦</span></div>
+        </div>
+        <div class="pillars-grid">
+          <div class="pillar-card reveal" data-delay="1">
+            <div class="pillar-number">I</div>
+            <div class="pillar-icon"><i class="fa-solid fa-cross"></i></div>
+            <h3 class="pillar-title">For God</h3>
+            <p class="pillar-text">Gentle reminders that God is experienced through gratitude, kindness, wonder, and reflection. Spirituality isn't reserved for places of worship alone — it exists within creation itself.</p>
+          </div>
+          <div class="pillar-card reveal" data-delay="2">
+            <div class="pillar-number">II</div>
+            <div class="pillar-icon"><i class="fa-solid fa-heart"></i></div>
+            <h3 class="pillar-title">For Love</h3>
+            <p class="pillar-text">Companionship, sacrifice, patience, friendship, family, and unconditional acceptance. Love becomes less about emotion and more about commitment, understanding, and shared growth.</p>
+          </div>
+          <div class="pillar-card reveal" data-delay="3">
+            <div class="pillar-number">III</div>
+            <div class="pillar-icon"><i class="fa-solid fa-seedling"></i></div>
+            <h3 class="pillar-title">For Thought</h3>
+            <p class="pillar-text">Instead of providing answers, the book asks better questions. Each poem encourages quiet reflection about life, purpose, mortality, kindness, forgiveness, and hope.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Reviews -->
+    <section class="review-strip">
+      <div class="container">
+        <div class="text-center reveal">
+          <p class="t-eyebrow" style="color:var(--c-gold)">Reader Reviews</p>
+          <h2 class="t-display t-display-dark mt-2">Words From<br>Our Readers</h2>
+          <div class="gold-divider mt-3"><span class="gold-divider-icon">✦</span></div>
+        </div>
+        <div class="reviews-grid-home">
+          <div class="review-card-home reveal" data-delay="1">
+            <div class="review-stars">★★★★★</div>
+            <p class="review-text-home">"Cycles is the kind of book you don't simply read once. I keep it on my bedside table and return to different poems whenever I need perspective or encouragement. Every reading offers something new."</p>
+            <span class="review-author">— Sarah M., Ohio</span>
+          </div>
+          <div class="review-card-home reveal" data-delay="2">
+            <div class="review-stars">★★★★★</div>
+            <p class="review-text-home">"I've read many inspirational books over the years, but this collection feels incredibly genuine. The poetry is simple without being simplistic, thoughtful without becoming preachy. A beautiful companion."</p>
+            <span class="review-author">— David R., California</span>
+          </div>
+          <div class="review-card-home reveal" data-delay="3">
+            <div class="review-stars">★★★★★</div>
+            <p class="review-text-home">"The combination of poetic writing and symbolic illustrations creates an unforgettable reading experience. Cycles encourages you to slow down, think deeply, and appreciate both life's beauty and its challenges."</p>
+            <span class="review-author">— Emily K., North Carolina</span>
+          </div>
+        </div>
+        <div class="text-center mt-5 reveal">
+          <a href="#" class="btn-outline" style="color:var(--c-gold-light);border-color:var(--c-gold);" data-nav="reviews">
+            <span>All Reviews</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta-section">
+      <div class="cta-inner container-narrow text-center">
+        <p class="t-eyebrow reveal" style="color:var(--c-gold-light)">Begin Your Journey</p>
+        <h2 class="t-display t-display-dark mt-3 reveal" data-delay="1">
+          Some books are read.<br>
+          <em style="font-family:var(--f-script);color:var(--c-gold-light);font-size:1.1em;">Others are experienced.</em>
+        </h2>
+        <p class="t-lead mt-4 reveal" data-delay="2" style="color:rgba(250,247,240,0.6)">Begin your own journey through faith, love, and life's greatest reflections.</p>
+        <div class="mt-5 d-flex gap-3 justify-content-center flex-wrap reveal" data-delay="3">
+          <a href="#" class="btn-gold" data-nav="buy">
+            <span>Buy on Amazon</span>
+            <i class="fa-brands fa-amazon"></i>
+          </a>
+          <a href="#" class="btn-outline" style="color:var(--c-cream);border-color:rgba(250,247,240,0.3);" data-nav="inside">
+            <span>Preview the Book</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </div><!-- /page-home -->
+
+
+  <!-- ===================================================
+       PAGE: ABOUT THE BOOK
+       =================================================== -->
+  <div id="page-about" class="page">
+
+    <!-- Hero -->
+    <section class="about-hero">
+      <div class="container">
+        <div class="about-hero-content">
+          <p class="t-eyebrow" style="color:var(--c-gold)">About the Book</p>
+          <h1 class="t-display t-display-dark mt-2">A Journey Through<br>Faith, Love &amp; the Human Spirit</h1>
+          <div class="gold-divider mt-3 justify-content-start" style="justify-content:flex-start!important">
+            <span class="gold-divider-icon">✦</span>
+            <div style="width:60px;height:1px;background:var(--c-gold);opacity:0.5;"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Main content -->
+    <section class="section">
+      <div class="container">
+        <div class="about-content-grid">
+          <div class="about-sticky-img reveal-left">
+            <img src="images/front-cover.jpeg" alt="Cycles Book Cover" class="about-img-main" />
+            <p class="about-img-credit">Cycles — James J. Nowdomski III</p>
+          </div>
+          <div class="about-text-col">
+            <div class="reveal">
+              <h2 class="about-section-title">What Is Cycles?</h2>
+              <p class="t-body">Life moves in rhythms. Every sunrise follows a sunset. Every ending carries the promise of a new beginning. In <em>Cycles</em>, author James J. Nowdomski III invites readers on a deeply personal journey through the spiritual, emotional, and philosophical experiences that shape every human life.</p>
+            </div>
+            <div class="reveal" data-delay="1">
+              <h2 class="about-section-title">A Collection Unlike Any Other</h2>
+              <p class="t-body">Rather than telling one continuous story, <em>Cycles</em> offers a collection of original poems, reflections, and meditations that explore three of humanity's greatest forces: Faith in God, the power of love, and the wisdom found through life's experiences.</p>
+              <p class="t-body mt-3">Each page encourages readers to pause, reflect, and discover meaning within ordinary moments. Whether contemplating nature, honoring loved ones, grieving loss, celebrating hope, or searching for purpose, every poem serves as an invitation to look inward while appreciating the beauty surrounding us.</p>
+            </div>
+            <div class="reveal" data-delay="2">
+              <h2 class="about-section-title">Illustrations &amp; Art</h2>
+              <p class="t-body">Enhanced by symbolic illustrations, <em>Cycles</em> blends poetry with visual art to create an experience that is both peaceful and thought-provoking. Each illustration deepens the meaning of the verse it accompanies.</p>
+            </div>
+            <div class="reveal" data-delay="3">
+              <h2 class="about-section-title">Perfect For</h2>
+              <p class="t-body">Perfect for readers seeking spiritual encouragement, quiet inspiration, and timeless reflections, <em>Cycles</em> reminds us that although life constantly changes, its greatest truths remain beautifully connected.</p>
+              <div class="mt-4 d-flex gap-3 flex-wrap">
+                <a href="#" class="btn-primary" data-nav="buy">
+                  <span>Get Your Copy</span>
+                  <i class="fa-solid fa-arrow-right"></i>
+                </a>
+                <a href="#" class="btn-outline" data-nav="inside">
+                  <span>Preview Inside</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Three Themes -->
+    <section class="section section-dark">
+      <div class="container">
+        <div class="text-center reveal">
+          <p class="t-eyebrow">Three Sections</p>
+          <h2 class="t-display t-display-dark mt-2">The Soul of Cycles</h2>
+          <div class="gold-divider mt-3"><span class="gold-divider-icon">✦</span></div>
+        </div>
+        <div class="about-three-grid mt-5">
+          <div class="about-theme-card reveal" data-delay="1">
+            <div class="theme-icon"><i class="fa-solid fa-dove"></i></div>
+            <h3 class="theme-title" style="color:var(--c-cream)">For God</h3>
+            <p class="theme-desc" style="color:rgba(250,247,240,0.55)">A section devoted to faith, wonder, and the quiet presence of the divine in everyday life.</p>
+          </div>
+          <div class="about-theme-card reveal" data-delay="2">
+            <div class="theme-icon"><i class="fa-solid fa-heart-pulse"></i></div>
+            <h3 class="theme-title" style="color:var(--c-cream)">For Love</h3>
+            <p class="theme-desc" style="color:rgba(250,247,240,0.55)">Poems that celebrate all dimensions of love — romantic, familial, enduring, and grace-filled.</p>
+          </div>
+          <div class="about-theme-card reveal" data-delay="3">
+            <div class="theme-icon"><i class="fa-solid fa-infinity"></i></div>
+            <h3 class="theme-title" style="color:var(--c-cream)">For Thought</h3>
+            <p class="theme-desc" style="color:rgba(250,247,240,0.55)">Philosophical reflections on purpose, mortality, change, and the cyclical nature of all things.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Nature symbolism article teaser -->
+    <section class="section section-surface">
+      <div class="container-narrow text-center">
+        <p class="t-eyebrow reveal">Nature as Language</p>
+        <h2 class="t-display mt-2 reveal" data-delay="1">The Symbolism of Nature Throughout <em style="font-style:italic">Cycles</em></h2>
+        <div class="gold-divider mt-3 reveal" data-delay="2"><span class="gold-divider-icon">✦</span></div>
+        <p class="t-lead mt-4 reveal" data-delay="3">Nature appears throughout Cycles not merely as scenery but as a language. Trees represent growth. Rainbows symbolize hope. The ocean reflects eternity. Flowers suggest renewal. Seasons become metaphors for every stage of human life.</p>
+        <p class="t-body mt-3 reveal" data-delay="4">By weaving together natural imagery with spiritual insight, James Nowdomski illustrates that creation itself mirrors our emotional and spiritual journeys. Readers are encouraged to observe the natural world differently — not simply for its beauty, but for the wisdom it quietly reveals.</p>
+        <div class="mt-5 reveal" data-delay="5">
+          <a href="#" class="btn-primary" data-nav="articles">
+            <span>Read Full Articles</span>
+            <i class="fa-solid fa-arrow-right"></i>
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </div><!-- /page-about -->
+
+
+  <!-- ===================================================
+       PAGE: INSIDE THE BOOK
+       =================================================== -->
+  <div id="page-inside" class="page">
+
+    <section class="inside-hero">
+      <div class="container">
+        <div class="inside-hero-content position-relative z-2">
+          <p class="t-eyebrow" style="color:var(--c-gold)">A Glimpse Within</p>
+          <h1 class="t-display t-display-dark mt-2">Inside the Book</h1>
+          <div class="gold-divider mt-3 justify-content-start">
+            <span class="gold-divider-icon" style="color:var(--c-gold)">✦</span>
+            <div style="width:60px;height:1px;background:var(--c-gold);opacity:0.5;"></div>
+          </div>
+          <p class="t-lead mt-3" style="color:rgba(250,247,240,0.65);max-width:620px">A glimpse into the poetry, reflections, and illustrations that make Cycles a journey of faith, love, and thoughtful living.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Preview Section -->
+    <section class="inside-preview-section section">
+      <div class="container">
+        <div class="preview-intro reveal">
+          <p class="t-eyebrow text-center">Selected Pages</p>
+          <h2 class="t-display text-center mt-2">Explore <em style="font-family:var(--f-script);font-style:normal;color:var(--c-primary)">Cycles</em></h2>
+          <div class="gold-divider mt-3"><span class="gold-divider-icon">✦</span></div>
+          <p class="t-lead text-center mt-3" style="max-width:580px;margin:0 auto">Explore selected pages from each section of the book.</p>
+        </div>
+
+        <div class="preview-grid">
+
+          <!-- Card 1 -->
+          <div class="preview-card reveal" data-delay="1">
+            <div class="preview-card-tag">1 | Page 4</div>
+            <div class="preview-text-area">
+              <span class="preview-section-label">For God</span>
+              <h3 class="preview-poem-title">Find Me</h3>
+              <div class="gold-divider" style="justify-content:flex-start;margin:4px 0"><span class="gold-divider-icon">✦</span></div>
+              <p class="preview-poem-text">
+                I am where the oceans touch the horizon and the mountains meet the heavens.<br><br>
+                I am where the rainbows touch the stars and the darkness meets the light.<br><br>
+                I am where the heart hugs the soul and the spirit gives life.<br><br>
+                <em>— Touch Me</em>
+              </p>
+              <span class="preview-page-num">Page 4</span>
+            </div>
+            <div class="preview-img-area">
+              <img src="images/preview-find-me.jpeg" alt="Spiritual journey illustration - Find Me" />
+            </div>
+          </div>
+
+          <!-- Card 2 -->
+          <div class="preview-card reveal" data-delay="2">
+            <div class="preview-card-tag">2 | Page 9</div>
+            <div class="preview-text-area">
+              <span class="preview-section-label">For God</span>
+              <h3 class="preview-poem-title">The Eye of Creation</h3>
+              <div class="gold-divider" style="justify-content:flex-start;margin:4px 0"><span class="gold-divider-icon">✦</span></div>
+              <p class="preview-poem-text">
+                Balance lives at the heart of all things — light and shadow, nature and city, the ancient and the now.<br><br>
+                The divine eye sees all cycles, all seasons, all beginnings disguised as endings.
+              </p>
+              <span class="preview-page-num">Page 9</span>
+            </div>
+            <div class="preview-img-area" style="background:var(--c-surface)">
+              <img src="images/preview-eye-of-creation.jpeg" alt="Yin Yang balance illustration - Eye of Creation" style="filter:grayscale(30%)" />
+            </div>
+          </div>
+
+          <!-- Card 3 -->
+          <div class="preview-card reveal" data-delay="1">
+            <div class="preview-card-tag">3 | Page 33</div>
+            <div class="preview-text-area">
+              <span class="preview-section-label">For Love</span>
+              <h3 class="preview-poem-title">The Bond of Love</h3>
+              <div class="gold-divider" style="justify-content:flex-start;margin:4px 0"><span class="gold-divider-icon">✦</span></div>
+              <p class="preview-poem-text">
+                Two Souls united, two hearts combined. Two lives connected, forever in time.<br><br>
+                Through joy and through sorrow, through laughter and tears, our bond grows stronger with each passing year.<br><br>
+                Not by perfection, but by grace we choose. Love is the anchor that lifts and renews.
+              </p>
+              <span class="preview-page-num">Page 33</span>
+            </div>
+            <div class="preview-img-area">
+              <img src="images/preview-bond-of-love.jpeg" alt="Hands holding illustration - Bond of Love" />
+            </div>
+          </div>
+
+          <!-- Card 4 -->
+          <div class="preview-card reveal" data-delay="2">
+            <div class="preview-card-tag">4 | Page 47</div>
+            <div class="preview-text-area">
+              <span class="preview-section-label">For Love</span>
+              <h3 class="preview-poem-title">Roots &amp; Branches</h3>
+              <div class="gold-divider" style="justify-content:flex-start;margin:4px 0"><span class="gold-divider-icon">✦</span></div>
+              <p class="preview-poem-text">
+                A tree in full leaf stands as testament — that what is rooted in love reaches upward without fear.<br><br>
+                Every branch is a relationship. Every leaf, a moment given freely to the wind.
+              </p>
+              <span class="preview-page-num">Page 47</span>
+            </div>
+            <div class="preview-img-area">
+              <img src="images/preview-roots-branches.jpeg" alt="Tree roots and branches illustration" style="filter:sepia(20%)" />
+            </div>
+          </div>
+
+          <!-- Card 5 -->
+          <div class="preview-card reveal" data-delay="1">
+            <div class="preview-card-tag">5 | Page 57</div>
+            <div class="preview-text-area">
+              <span class="preview-section-label">For Thought</span>
+              <h3 class="preview-poem-title">Cycles</h3>
+              <div class="gold-divider" style="justify-content:flex-start;margin:4px 0"><span class="gold-divider-icon">✦</span></div>
+              <p class="preview-poem-text">
+                Life is a circle with no beginning and no end. It flows like the seasons, it shifts like the wind. We rise, we fall, we learn, we grow. Each ending simply teaches us to start again.<br><br>
+                Trust the turning. Trust the time. Trust the journey — it is all divine.
+              </p>
+              <span class="preview-page-num">Page 57</span>
+            </div>
+            <div class="preview-img-area">
+              <img src="images/preview-cycles.jpeg" alt="Seasons cycle illustration - Cycles" />
+            </div>
+          </div>
+
+          <!-- Card 6 — Wide Final Page -->
+          <div class="preview-card preview-card-wide reveal" data-delay="2">
+            <div class="preview-text-area">
+              <span class="preview-section-label">Final Page</span>
+              <div class="gold-divider" style="justify-content:flex-start;margin:12px 0"><span class="gold-divider-icon" style="color:var(--c-gold)">✦</span></div>
+              <h3 class="preview-poem-title">"There are no answers,<br>Only reasons."</h3>
+              <span class="preview-page-num">Page 97</span>
+              <div class="mt-4">
+                <a href="#" class="btn-gold" data-nav="buy">
+                  <span>Own Your Copy</span>
+                  <i class="fa-solid fa-arrow-right"></i>
+                </a>
+              </div>
+            </div>
+            <div class="preview-img-area" style="background:rgba(255,255,255,0.03);min-height:300px">
+              <img src="images/preview-final-page.jpeg" alt="Spiritual journey final page illustration" style="opacity:0.6" />
+            </div>
+          </div>
+
+        </div><!-- /preview-grid -->
+      </div>
+    </section>
+
+    <!-- Sections Overview -->
+    <section class="sections-overview">
+      <div class="container">
+        <div class="text-center reveal">
+          <p class="t-eyebrow">The Three Sections</p>
+          <h2 class="t-display t-display-dark mt-2">Every Section,<br>A New World</h2>
+          <div class="gold-divider mt-3"><span class="gold-divider-icon">✦</span></div>
+        </div>
+        <div class="sections-row">
+          <div class="section-overview-card reveal" data-delay="1">
+            <p class="section-roman">Section I</p>
+            <h3 class="section-ov-title">For God</h3>
+            <p class="section-ov-text">The opening section speaks of the divine found in ordinary creation — in oceans, mountains, rainbows, and silence. A gentle invitation to see spirituality everywhere.</p>
+          </div>
+          <div class="section-overview-card reveal" data-delay="2">
+            <p class="section-roman">Section II</p>
+            <h3 class="section-ov-title">For Love</h3>
+            <p class="section-ov-text">Poems that honor every form of love — between partners, within families, among lifelong friends. Love not as emotion but as daily, grace-filled choice.</p>
+          </div>
+          <div class="section-overview-card reveal" data-delay="3">
+            <p class="section-roman">Section III</p>
+            <h3 class="section-ov-title">For Thought</h3>
+            <p class="section-ov-text">The final section contemplates life's recurring patterns — change, loss, renewal, purpose. A philosophical companion for anyone willing to think deeply.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Buy CTA -->
+    <section class="cta-section">
+      <div class="cta-inner container-narrow text-center">
+        <p class="t-eyebrow reveal" style="color:var(--c-gold-light)">Ready to Experience the Complete Journey?</p>
+        <h2 class="t-display t-display-dark mt-3 reveal" data-delay="1">Own Your Copy of <em style="font-family:var(--f-script);color:var(--c-gold-light)">Cycles</em></h2>
+        <p class="t-lead mt-4 reveal" data-delay="2" style="color:rgba(250,247,240,0.6)">Discover the timeless reflections waiting within every page.</p>
+        <div class="mt-5 reveal" data-delay="3">
+          <p style="font-family:var(--f-sans);font-size:0.7rem;letter-spacing:0.2em;text-transform:uppercase;color:rgba(250,247,240,0.4);margin-bottom:24px">Available in Paperback &nbsp;•&nbsp; eBook</p>
+          <a href="#" class="btn-gold" data-nav="buy">
+            <span>Buy the Book</span>
+            <i class="fa-solid fa-arrow-right"></i>
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </div><!-- /page-inside -->
+
+
+  <!-- ===================================================
+       PAGE: BLOG
+       =================================================== -->
+  <div id="page-blog" class="page">
+
+    <section class="blog-hero">
+      <div class="container position-relative z-2">
+        <p class="t-eyebrow" style="color:var(--c-gold)">Reflections &amp; Thoughts</p>
+        <h1 class="t-display t-display-dark mt-2">The Blog</h1>
+        <div class="gold-divider mt-3" style="justify-content:flex-start">
+          <span class="gold-divider-icon" style="color:var(--c-gold)">✦</span>
+          <div style="width:60px;height:1px;background:var(--c-gold);opacity:0.5;"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="blog-grid">
+          <div class="blog-main">
+
+            <!-- Blog 1 -->
+            <article class="blog-card reveal" style="grid-template-columns:1fr">
+              <div class="blog-card-num">01</div>
+              <div style="display:grid;grid-template-columns:1fr">
+                <div class="blog-card-img-wrap" style="overflow:hidden;min-height:220px;background:var(--c-surface)">
+                  <img src="images/blog-1.jpeg" alt="Finding God in Everyday Moments" style="width:100%;height:100%;object-fit:cover;transition:transform 0.6s var(--ease-out)" onmouseover="this.style.transform='scale(1.05)'" onmouseout="this.style.transform='scale(1)'" />
+                </div>
+                <div class="blog-card-content">
+                <p class="blog-card-tag">Faith &amp; Spirituality</p>
+                <h2 class="blog-card-title">Finding God in Everyday Moments: What Cycles Teaches Us About Faith</h2>
+                <p class="blog-card-excerpt">Many people search for extraordinary moments to strengthen their faith. Yet Cycles suggests something much simpler — the presence of God can be found in ordinary experiences. A sunrise. The wind through trees. The silence of the night.</p>
+                <p style="font-family:var(--f-body);font-size:0.95rem;color:var(--c-ink-mid);line-height:1.8;margin-top:12px">Rather than presenting complicated theology, James Nowdomski offers gentle reminders that God is experienced through gratitude, kindness, wonder, and reflection. In today's fast-paced world, taking just a few moments to observe nature can become an act of worship. Perhaps faith isn't something we must find. Perhaps it has been quietly waiting for us all along.</p>
+                <a href="#" class="blog-card-read">
+                  Read Full Post <i class="fa-solid fa-arrow-right" style="font-size:0.6rem"></i>
+                </a>
+              </div>
+              </div>
+            </article>
+
+            <!-- Blog 2 -->
+            <article class="blog-card reveal" data-delay="1" style="grid-template-columns:1fr">
+              <div class="blog-card-num">02</div>
+              <div style="display:grid;grid-template-columns:1fr">
+                <div class="blog-card-img-wrap" style="overflow:hidden;min-height:220px;background:var(--c-surface)">
+                  <img src="images/blog-2.jpeg" alt="Love Beyond Romance" style="width:100%;height:100%;object-fit:cover;transition:transform 0.6s var(--ease-out)" onmouseover="this.style.transform='scale(1.05)'" onmouseout="this.style.transform='scale(1)'" />
+                </div>
+                <div class="blog-card-content">
+                <p class="blog-card-tag">Love &amp; Relationships</p>
+                <h2 class="blog-card-title">Love Beyond Romance: The Deeper Meaning Behind Cycles</h2>
+                <p class="blog-card-excerpt">Love is often portrayed as passion and attraction. Cycles offers something far richer — poems exploring companionship, sacrifice, patience, friendship, family, and unconditional acceptance.</p>
+                <p style="font-family:var(--f-body);font-size:0.95rem;color:var(--c-ink-mid);line-height:1.8;margin-top:12px">Readers discover that lasting relationships aren't built on perfection. They're built on grace. Whether honoring parents, children, spouses, or lifelong friends, the book reminds us that every meaningful relationship becomes part of the larger cycle of our lives. Love, after all, is not simply something we feel. It's something we continually choose.</p>
+                <a href="#" class="blog-card-read">
+                  Read Full Post <i class="fa-solid fa-arrow-right" style="font-size:0.6rem"></i>
+                </a>
+              </div>
+              </div>
+            </article>
+
+            <!-- Blog 3 -->
+            <article class="blog-card reveal" data-delay="2" style="grid-template-columns:1fr">
+              <div class="blog-card-num">03</div>
+              <div style="display:grid;grid-template-columns:1fr">
+                <div class="blog-card-img-wrap" style="overflow:hidden;min-height:220px;background:var(--c-surface)">
+                  <img src="images/blog-3.jpeg" alt="Why Reflection Matters" style="width:100%;height:100%;object-fit:cover;transition:transform 0.6s var(--ease-out)" onmouseover="this.style.transform='scale(1.05)'" onmouseout="this.style.transform='scale(1)'" />
+                </div>
+                <div class="blog-card-content">
+                <p class="blog-card-tag">Mindfulness &amp; Reflection</p>
+                <h2 class="blog-card-title">Why Reflection Matters More Than Ever</h2>
+                <p class="blog-card-excerpt">Modern life rarely slows down. Notifications replace conversations. Schedules replace silence. Cycles invites readers to do something increasingly uncommon: Think.</p>
+                <p style="font-family:var(--f-body);font-size:0.95rem;color:var(--c-ink-mid);line-height:1.8;margin-top:12px">Each poem encourages quiet reflection about life, purpose, mortality, kindness, forgiveness, and hope. Instead of providing answers, the book asks better questions. Those moments of contemplation often become the beginning of personal growth. Whether read one poem each morning or several chapters at a time, Cycles becomes more than a poetry collection — it becomes a companion for thoughtful living.</p>
+                <a href="#" class="blog-card-read">
+                  Read Full Post <i class="fa-solid fa-arrow-right" style="font-size:0.6rem"></i>
+                </a>
+              </div>
+              </div>
+            </article>
+
+          </div>
+
+          <!-- Sidebar -->
+          <aside class="blog-sidebar reveal-right">
+            <div class="sidebar-widget">
+              <h3 class="sidebar-title">About the Book</h3>
+              <img src="images/front-cover.jpeg" alt="Cycles" class="sidebar-book-img" />
+              <p class="sidebar-quote">"Life is a circle with no beginning and no end."</p>
+              <a href="#" class="sidebar-link" data-nav="buy">Get Your Copy →</a>
+            </div>
+            <div class="sidebar-widget">
+              <h3 class="sidebar-title">Quick Links</h3>
+              <div class="d-flex flex-column gap-2">
+                <a href="#" class="sidebar-link" data-nav="inside">Inside the Book</a>
+                <a href="#" class="sidebar-link" data-nav="reviews">Reader Reviews</a>
+                <a href="#" class="sidebar-link" data-nav="articles">Articles</a>
+              </div>
+            </div>
+            <div class="sidebar-widget">
+              <h3 class="sidebar-title">Final Words</h3>
+              <p class="sidebar-quote" style="font-size:1.3rem;color:var(--c-primary)">"There are no answers, only reasons."</p>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+  </div><!-- /page-blog -->
+
+
+  <!-- ===================================================
+       PAGE: ARTICLES
+       =================================================== -->
+  <div id="page-articles" class="page">
+
+    <section class="articles-hero">
+      <div class="container position-relative z-2">
+        <p class="t-eyebrow" style="color:var(--c-gold-light)">Insights &amp; Essays</p>
+        <h1 class="t-display mt-2" style="color:var(--c-cream)">Articles</h1>
+        <div class="gold-divider mt-3" style="justify-content:flex-start">
+          <span class="gold-divider-icon" style="color:var(--c-gold-light)">✦</span>
+          <div style="width:60px;height:1px;background:var(--c-gold-light);opacity:0.5;"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="text-center reveal" style="max-width:600px;margin:0 auto 60px">
+          <p class="t-eyebrow">Thoughtful Reading</p>
+          <h2 class="t-display mt-2">Deeper Dives into the Themes of Cycles</h2>
+          <div class="gold-divider mt-3"><span class="gold-divider-icon">✦</span></div>
+        </div>
+
+        <div class="articles-grid">
+
+          <article class="article-card reveal" data-delay="1">
+            <div style="overflow:hidden;border-radius:2px;margin-bottom:20px">
+              <img src="images/articles-1.jpeg" alt="Power of Inspirational Poetry" style="width:100%;height:200px;object-fit:cover;transition:transform 0.6s var(--ease-out)" onmouseover="this.style.transform='scale(1.05)'" onmouseout="this.style.transform='scale(1)'" />
+            </div>
+            <p class="article-num">Article 01</p>
+            <h2 class="article-title">The Enduring Power of Inspirational Poetry in Modern Life</h2>
+            <p class="article-excerpt">Despite living in an age dominated by short-form content and constant digital communication, inspirational poetry continues to resonate with readers across generations. Books like Cycles demonstrate that poetry remains uniquely capable of expressing profound truths using remarkably few words.</p>
+            <p class="article-excerpt">Unlike lengthy discussions, poetry encourages readers to pause and interpret meaning through personal experience. Themes such as faith, compassion, forgiveness, and hope become deeply personal rather than instructional. As people increasingly seek mindfulness and emotional wellness, reflective poetry offers both comfort and perspective.</p>
+            <a href="#" class="article-read-more">Read Article <i class="fa-solid fa-arrow-right" style="font-size:0.6rem"></i></a>
+          </article>
+
+          <article class="article-card reveal" data-delay="2">
+            <div style="overflow:hidden;border-radius:2px;margin-bottom:20px">
+              <img src="images/articles-2.jpeg" alt="Symbolism of Nature" style="width:100%;height:200px;object-fit:cover;transition:transform 0.6s var(--ease-out)" onmouseover="this.style.transform='scale(1.05)'" onmouseout="this.style.transform='scale(1)'" />
+            </div>
+            <p class="article-num">Article 02</p>
+            <h2 class="article-title">The Symbolism of Nature Throughout Cycles</h2>
+            <p class="article-excerpt">Nature appears throughout Cycles not merely as scenery but as a language. Trees represent growth. Rainbows symbolize hope. The ocean reflects eternity. Flowers suggest renewal. Seasons become metaphors for every stage of human life.</p>
+            <p class="article-excerpt">By weaving together natural imagery with spiritual insight, James Nowdomski illustrates that creation itself mirrors our emotional and spiritual journeys. Readers are encouraged to observe the natural world differently — not simply for its beauty, but for the wisdom it quietly reveals.</p>
+            <a href="#" class="article-read-more">Read Article <i class="fa-solid fa-arrow-right" style="font-size:0.6rem"></i></a>
+          </article>
+
+          <article class="article-card reveal" data-delay="3">
+            <div style="overflow:hidden;border-radius:2px;margin-bottom:20px">
+              <img src="images/articles-3.jpeg" alt="Living Through Life's Cycles" style="width:100%;height:200px;object-fit:cover;transition:transform 0.6s var(--ease-out)" onmouseover="this.style.transform='scale(1.05)'" onmouseout="this.style.transform='scale(1)'" />
+            </div>
+            <p class="article-num">Article 03</p>
+            <h2 class="article-title">Living Through Life's Cycles: Lessons From Poetry</h2>
+            <p class="article-excerpt">Every person experiences seasons of joy, grief, uncertainty, love, and renewal. The title Cycles captures this universal truth. Rather than resisting change, the collection encourages readers to embrace life's continual movement.</p>
+            <p class="article-excerpt">Difficult seasons eventually give way to healing. Loss makes room for gratitude. Questions lead to understanding. Hope returns after despair. These recurring patterns remind us that no experience exists in isolation — every ending carries the possibility of another beginning.</p>
+            <a href="#" class="article-read-more">Read Article <i class="fa-solid fa-arrow-right" style="font-size:0.6rem"></i></a>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Quote CTA -->
+    <section class="section section-surface">
+      <div class="container-narrow text-center">
+        <p class="t-eyebrow reveal">A Thought to Carry</p>
+        <blockquote class="reveal mt-3" data-delay="1" style="font-family:var(--f-display);font-size:clamp(1.5rem,3.5vw,2.5rem);font-style:italic;color:var(--c-primary);line-height:1.4">
+          "Sometimes the shortest messages leave the deepest impressions."
+        </blockquote>
+        <div class="gold-divider mt-4 reveal" data-delay="2"><span class="gold-divider-icon">✦</span></div>
+        <div class="mt-4 reveal" data-delay="3">
+          <a href="#" class="btn-primary" data-nav="buy">
+            <span>Experience the Book</span>
+            <i class="fa-solid fa-arrow-right"></i>
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </div><!-- /page-articles -->
+
+
+  <!-- ===================================================
+       PAGE: REVIEWS
+       =================================================== -->
+  <div id="page-reviews" class="page">
+
+    <section class="reviews-hero">
+      <div class="container">
+        <p class="t-eyebrow reveal">What Readers Say</p>
+        <h1 class="t-display mt-2 reveal" data-delay="1">Reader Reviews</h1>
+        <div class="gold-divider mt-3 reveal" data-delay="2" style="justify-content:flex-start">
+          <span class="gold-divider-icon">✦</span>
+          <div style="width:60px;height:1px;background:var(--c-gold);opacity:0.5;"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Review -->
+    <section class="reviews-featured">
+      <div class="container">
+        <div class="text-center reveal">
+          <p class="t-eyebrow">Featured Review</p>
+          <h2 class="t-display t-display-dark mt-2">In Their Words</h2>
+          <div class="gold-divider mt-3"><span class="gold-divider-icon">✦</span></div>
+        </div>
+        <div class="featured-review reveal" data-delay="1">
+          <p class="featured-review-text">"Cycles is the kind of book you don't simply read once. I keep it on my bedside table and return to different poems whenever I need perspective or encouragement. Every reading offers something new — a different meaning, a different comfort, a different truth."</p>
+          <p class="featured-review-author">★★★★★ &nbsp;—&nbsp; Sarah M., Ohio</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- All Reviews -->
+    <section class="section">
+      <div class="container">
+        <div class="text-center reveal">
+          <p class="t-eyebrow">All Reviews</p>
+          <h2 class="t-display mt-2">Voices From Our Community</h2>
+          <div class="gold-divider mt-3"><span class="gold-divider-icon">✦</span></div>
+        </div>
+        <div class="reviews-grid-page">
+
+          <div class="review-card-page reveal" data-delay="1">
+            <div class="review-stars-page">★★★★★</div>
+            <p class="review-text-page">"Cycles is the kind of book you don't simply read once. I keep it on my bedside table and return to different poems whenever I need perspective or encouragement. Every reading offers something new."</p>
+            <span class="review-author-page">Sarah M., Ohio</span>
+          </div>
+
+          <div class="review-card-page reveal" data-delay="2">
+            <div class="review-stars-page">★★★★★</div>
+            <p class="review-text-page">"I've read many inspirational books over the years, but this collection feels incredibly genuine. The poetry is simple without being simplistic, thoughtful without becoming preachy. It's a beautiful companion for anyone seeking reflection."</p>
+            <span class="review-author-page">David R., California</span>
+          </div>
+
+          <div class="review-card-page reveal" data-delay="3">
+            <div class="review-stars-page">★★★★★</div>
+            <p class="review-text-page">"The combination of poetic writing and symbolic illustrations creates an unforgettable reading experience. Cycles encourages you to slow down, think deeply, and appreciate both life's beauty and its challenges. Highly recommended."</p>
+            <span class="review-author-page">Emily K., North Carolina</span>
+          </div>
+
+          <div class="review-card-page reveal" data-delay="1">
+            <div class="review-stars-page">★★★★★</div>
+            <p class="review-text-page">"This book found me at exactly the right time. The words on each page felt like they were written specifically for what I was going through. A rare and precious gift."</p>
+            <span class="review-author-page">Margaret T., Texas</span>
+          </div>
+
+          <div class="review-card-page reveal" data-delay="2">
+            <div class="review-stars-page">★★★★★</div>
+            <p class="review-text-page">"Bought this as a gift for my mother and ended up reading it myself first. We now discuss the poems together over coffee on Sunday mornings. It's become a beautiful family tradition."</p>
+            <span class="review-author-page">Robert A., Illinois</span>
+          </div>
+
+          <div class="review-card-page reveal" data-delay="3">
+            <div class="review-stars-page">★★★★★</div>
+            <p class="review-text-page">"As someone who rarely reads poetry, I was surprised by how accessible and moving Cycles turned out to be. The illustrations add another layer of meaning that I keep discovering with each new reading."</p>
+            <span class="review-author-page">Jennifer L., Florida</span>
+          </div>
+
+        </div>
+
+        <div class="text-center mt-5 reveal">
+          <a href="#" class="btn-primary" data-nav="buy">
+            <span>Get Your Copy</span>
+            <i class="fa-solid fa-arrow-right"></i>
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </div><!-- /page-reviews -->
+
+
+  <!-- ===================================================
+       PAGE: BUY THE BOOK
+       =================================================== -->
+  <div id="page-buy" class="page">
+
+    <section class="buy-hero">
+      <div class="buy-hero-content">
+        <p class="t-eyebrow" style="color:var(--c-gold)">Own Your Copy</p>
+        <h1 class="t-display t-display-dark mt-2">Begin Your<br>Own Journey</h1>
+        <div class="gold-divider mt-3" style="justify-content:flex-start">
+          <span class="gold-divider-icon" style="color:var(--c-gold)">✦</span>
+          <div style="width:60px;height:1px;background:var(--c-gold);opacity:0.5;"></div>
+        </div>
+        <p class="t-lead mt-3" style="color:rgba(250,247,240,0.65)">Some books are read. Others are experienced. Cycles is a timeless collection that encourages readers to slow down, reconnect with their faith, embrace love, and reflect on life's ever-changing journey.</p>
+        <div class="d-flex gap-3 flex-wrap mt-4">
+          <a href="#" class="btn-gold">
+            <i class="fa-brands fa-amazon"></i>
+            <span>Buy on Amazon</span>
+          </a>
+          <!-- <a href="#" class="btn-outline" style="color:var(--c-cream);border-color:rgba(250,247,240,0.3)">
+            <span>Order Direct</span>
+          </a> -->
+        </div>
+      </div>
+      <div class="buy-hero-img-wrap">
+        <img src="images/front-cover.jpeg" alt="Cycles by James J. Nowdomski III" class="buy-hero-book" />
+      </div>
+    </section>
+
+    <!-- Formats -->
+    <section class="buy-formats">
+      <div class="container">
+        <div class="text-center reveal">
+          <p class="t-eyebrow">Available Formats</p>
+          <h2 class="t-display mt-2">Choose Your Format</h2>
+          <div class="gold-divider mt-3"><span class="gold-divider-icon">✦</span></div>
+        </div>
+        <div class="formats-grid">
+          <div class="format-card reveal" data-delay="1">
+            <div class="format-icon"><i class="fa-solid fa-book-open"></i></div>
+            <h3 class="format-title">Paperback</h3>
+            <p class="format-desc">Hold the pages in your hands. Annotate, bookmark, and return to your favorite poems. The paperback edition makes a beautiful gift for any occasion.</p>
+            <a href="#" class="btn-primary mt-3">
+              <span>Order Paperback</span>
+              <i class="fa-brands fa-amazon"></i>
+            </a>
+          </div>
+          <div class="format-card reveal" data-delay="2">
+            <div class="format-icon"><i class="fa-solid fa-tablet-screen-button"></i></div>
+            <h3 class="format-title">eBook</h3>
+            <p class="format-desc">Carry Cycles everywhere you go. The digital edition delivers the same beautiful typography and artwork to your Kindle, iPad, or reading device of choice.</p>
+            <a href="#" class="btn-primary mt-3">
+              <span>Get the eBook</span>
+              <i class="fa-brands fa-amazon"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Perfect For -->
+    <section class="buy-perfect-for">
+      <div class="container">
+        <div class="text-center reveal">
+          <p class="t-eyebrow">Perfect For Readers Who Enjoy</p>
+          <h2 class="t-display t-display-dark mt-2">Is Cycles Right for You?</h2>
+          <div class="gold-divider mt-3"><span class="gold-divider-icon">✦</span></div>
+        </div>
+        <div class="perfect-list">
+          <div class="perfect-item reveal" data-delay="1">
+            <i class="fa-solid fa-feather-pointed"></i>
+            <span class="perfect-item-text">Inspirational Poetry</span>
+          </div>
+          <div class="perfect-item reveal" data-delay="2">
+            <i class="fa-solid fa-cross"></i>
+            <span class="perfect-item-text">Christian &amp; Spiritual Reflection</span>
+          </div>
+          <div class="perfect-item reveal" data-delay="3">
+            <i class="fa-solid fa-sun"></i>
+            <span class="perfect-item-text">Daily Devotionals</span>
+          </div>
+          <div class="perfect-item reveal" data-delay="1">
+            <i class="fa-solid fa-brain"></i>
+            <span class="perfect-item-text">Philosophical Writing</span>
+          </div>
+          <div class="perfect-item reveal" data-delay="2">
+            <i class="fa-solid fa-spa"></i>
+            <span class="perfect-item-text">Mindfulness &amp; Personal Growth</span>
+          </div>
+          <div class="perfect-item reveal" data-delay="3">
+            <i class="fa-solid fa-gift"></i>
+            <span class="perfect-item-text">Meaningful Gift Books</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Final CTA -->
+    <section class="cta-section">
+      <div class="cta-inner container-narrow text-center">
+        <p class="t-eyebrow reveal" style="color:var(--c-gold-light)">Order Your Copy Today</p>
+        <h2 class="t-display t-display-dark mt-3 reveal" data-delay="1">Begin your own journey through faith, love &amp; life's greatest reflections.</h2>
+        <div class="mt-5 d-flex gap-3 justify-content-center flex-wrap reveal" data-delay="2">
+          <a href="#" class="btn-gold">
+            <i class="fa-brands fa-amazon"></i>
+            <span>Buy on Amazon</span>
+          </a>
+          <!-- <a href="#" class="btn-outline" style="color:var(--c-cream);border-color:rgba(250,247,240,0.3)">
+            <span>Order Direct</span>
+          </a> -->
+        </div>
+      </div>
+    </section>
+
+  </div><!-- /page-buy -->
+
+
+  <!-- ===================================================
+       PAGE: CONTACT
+       =================================================== -->
+  <div id="page-contact" class="page">
+
+    <section class="contact-hero">
+      <div class="container position-relative z-2">
+        <p class="t-eyebrow" style="color:var(--c-gold-light)">Get in Touch</p>
+        <h1 class="t-display mt-2" style="color:var(--c-cream)">Contact</h1>
+        <div class="gold-divider mt-3" style="justify-content:flex-start">
+          <span class="gold-divider-icon" style="color:var(--c-gold-light)">✦</span>
+          <div style="width:60px;height:1px;background:var(--c-gold-light);opacity:0.5;"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="contact-grid">
+          <div class="contact-info reveal-left">
+            <div>
+              <p class="t-eyebrow">James J. Nowdomski III</p>
+              <h2 class="t-display mt-2" style="font-size:clamp(2rem,4vw,3rem)">Let's Connect</h2>
+              <div class="gold-divider mt-3" style="justify-content:flex-start">
+                <span class="gold-divider-icon">✦</span>
+                <div style="width:40px;height:1px;background:var(--c-gold);opacity:0.5;"></div>
+              </div>
+              <p class="t-body mt-3">Whether you have a question about the book, a media inquiry, or simply want to share how Cycles has touched your life, I'd love to hear from you.</p>
+            </div>
+            <div class="contact-info-block">
+              <span class="contact-info-label">Email</span>
+              <span class="contact-info-value">contact@jamesnowdomski.com</span>
+            </div>
+            <div class="contact-info-block">
+              <span class="contact-info-label">Available For</span>
+              <span class="contact-info-value">Book signings, speaking engagements, media interviews, and reader correspondence.</span>
+            </div>
+            <div class="contact-info-block">
+              <span class="contact-info-label">Follow Along</span>
+              <div class="contact-social mt-2">
+                <a href="#" class="social-btn" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                <a href="#" class="social-btn" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#" class="social-btn" aria-label="Twitter"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="currentColor" style="display:inline-block;vertical-align:middle"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a>
+                <a href="#" class="social-btn" aria-label="Amazon"><i class="fa-brands fa-amazon"></i></a>
+              </div>
+            </div>
+            <div class="p-4" style="background:var(--c-surface);border-left:3px solid var(--c-gold)">
+              <p style="font-family:var(--f-body);font-size:1.15rem;font-style:italic;color:var(--c-primary);line-height:1.6">"There are no answers, only reasons."</p>
+              <p style="font-family:var(--f-sans);font-size:0.62rem;letter-spacing:0.2em;text-transform:uppercase;color:var(--c-gold);margin-top:12px">— Cycles, Final Page</p>
+            </div>
+          </div>
+
+          <div class="contact-form-wrap reveal-right">
+            <div class="mb-4">
+              <p class="t-eyebrow">Send a Message</p>
+              <h3 class="t-display mt-2" style="font-size:clamp(1.5rem,3vw,2.25rem)">I'd Love to<br>Hear From You</h3>
+            </div>
+            <form id="contactForm">
+              <div class="form-row">
+                <div class="form-group">
+                  <label class="form-label" for="firstName">First Name</label>
+                  <input type="text" id="firstName" class="form-input" placeholder="Jane" required />
+                </div>
+                <div class="form-group">
+                  <label class="form-label" for="lastName">Last Name</label>
+                  <input type="text" id="lastName" class="form-input" placeholder="Smith" required />
+                </div>
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="email">Email Address</label>
+                <input type="email" id="email" class="form-input" placeholder="jane@example.com" required />
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="subject">Subject</label>
+                <select id="subject" class="form-select form-input">
+                  <option value="">Select a topic...</option>
+                  <option>General Inquiry</option>
+                  <option>Book Review / Testimonial</option>
+                  <option>Media / Interview Request</option>
+                  <option>Speaking Engagement</option>
+                  <option>Book Signing Event</option>
+                  <option>Wholesale / Bulk Order</option>
+                  <option>Other</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="message">Message</label>
+                <textarea id="message" class="form-textarea" placeholder="Share your thoughts, questions, or how Cycles has touched your life..." required></textarea>
+              </div>
+              <button type="submit" class="btn-primary w-100">
+                <span>Send Message</span>
+                <i class="fa-solid fa-paper-plane"></i>
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </div><!-- /page-contact -->
+
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <div class="footer-logo">Cycles</div>
+          <p class="footer-tagline">A journey through faith, love, and the human spirit. Poetry and reflections by James J. Nowdomski III.</p>
+          <div class="footer-socials">
+            <a href="#" class="footer-social" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#" class="footer-social" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" class="footer-social" aria-label="X"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="currentColor" style="display:inline-block;vertical-align:middle"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a>
+            <a href="#" class="footer-social" aria-label="Amazon"><i class="fa-brands fa-amazon"></i></a>
+          </div>
+        </div>
+        <div>
+          <h4 class="footer-col-title">Navigate</h4>
+          <ul class="footer-links">
+            <li><a href="#" class="footer-link" data-nav="home">Home</a></li>
+            <li><a href="#" class="footer-link" data-nav="about">About the Book</a></li>
+            <li><a href="#" class="footer-link" data-nav="inside">Inside the Book</a></li>
+            <li><a href="#" class="footer-link" data-nav="blog">Blog</a></li>
+            <li><a href="#" class="footer-link" data-nav="articles">Articles</a></li>
+            <li><a href="#" class="footer-link" data-nav="reviews">Reviews</a></li>
+            <li><a href="#" class="footer-link" data-nav="contact">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-col-title">The Book</h4>
+          <ul class="footer-links">
+            <li><a href="#" class="footer-link" data-nav="buy">Buy Paperback</a></li>
+            <li><a href="#" class="footer-link" data-nav="buy">Buy eBook</a></li>
+            <li><a href="#" class="footer-link" data-nav="inside">Preview Pages</a></li>
+            <li><a href="#" class="footer-link" data-nav="reviews">Reader Reviews</a></li>
+          </ul>
+          <div class="mt-4">
+            <a href="#" class="btn-gold" style="padding:12px 24px;font-size:0.65rem" data-nav="buy">
+              <span>Buy the Book</span>
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p class="footer-copy">&copy; 2026 James J. Nowdomski III · All Rights Reserved · Cycles</p>
+        <p class="footer-copy" style="font-style:italic;opacity:0.6">"There are no answers, only reasons."</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- External Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/split-type@0.3.4/umd/index.min.js"></script>
+  <script src="https://unpkg.com/lenis@1.3.25/dist/lenis.min.js"></script>
+  <script src="js/custom.min.js"></script>
+</body>
+</html>
