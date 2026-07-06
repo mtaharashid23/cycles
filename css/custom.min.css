@@ -482,6 +482,7 @@ dl {
   overflow: hidden;
   padding-top: var(--nav-h);
   background: var(--c-bg-dark);
+  padding-bottom: 8rem;
 }
 .hero-bg-texture {
   position: absolute;
